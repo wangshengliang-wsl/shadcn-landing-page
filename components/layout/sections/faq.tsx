@@ -13,32 +13,32 @@ interface FAQProps {
 
 const FAQList: FAQProps[] = [
   {
-    question: "Is this template free?",
-    answer: "Yes. It is a free NextJS Shadcn template.",
+    question: "这个模板是免费的吗？",
+    answer: "是的。这是一个免费的 NextJS Shadcn 模板。",
     value: "item-1",
   },
   {
-    question: "Duis aute irure dolor in reprehenderit in voluptate velit?",
+    question: "如何开始使用这个模板？",
     answer:
-      "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sint labore quidem quam consectetur sapiente, iste rerum reiciendis animi nihil nostrum sit quo, modi quod.",
+      "您可以从 GitHub 克隆或下载项目，然后运行 npm install 安装依赖，最后使用 npm run dev 启动开发服务器。详细的安装说明请参阅文档。",
     value: "item-2",
   },
   {
     question:
-      "Lorem ipsum dolor sit amet Consectetur natus dolor minus quibusdam?",
+      "我可以用这个模板来创建商业项目吗？",
     answer:
-      "Lorem ipsum dolor sit amet consectetur, adipisicing elit. Labore qui nostrum reiciendis veritatis.",
+      "可以。这个模板使用 MIT 许可证，您可以自由地用于个人或商业项目。",
     value: "item-3",
   },
   {
-    question: "Excepteur sint occaecat cupidata non proident sunt?",
-    answer: "Lorem ipsum dolor sit amet consectetur, adipisicing elit.",
+    question: "这个模板是否提供技术支持？",
+    answer: "我们提供社区支持。您可以在 GitHub 上提交问题或加入我们的 Discord 社区寻求帮助。",
     value: "item-4",
   },
   {
     question:
-      "Enim ad minim veniam, quis nostrud exercitation ullamco laboris?",
-    answer: "consectetur adipisicing elit. Sint labore.",
+      "我可以自定义模板的样式和组件吗？",
+    answer: "当然可以。模板基于 Shadcn UI 构建，所有组件都完全可定制，您可以根据需要修改颜色、字体和布局。",
     value: "item-5",
   },
 ];
@@ -48,11 +48,11 @@ export const FAQSection = () => {
     <section id="faq" className="container md:w-[700px] py-24 sm:py-32">
       <div className="text-center mb-8">
         <h2 className="text-lg text-primary text-center mb-2 tracking-wider">
-          FAQS
+          常见问题
         </h2>
 
         <h2 className="text-3xl md:text-4xl text-center font-bold">
-          Common Questions
+          常见问题解答
         </h2>
       </div>
 

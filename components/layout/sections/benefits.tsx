@@ -11,27 +11,27 @@ interface BenefitsProps {
 const benefitList: BenefitsProps[] = [
   {
     icon: "Blocks",
-    title: "Build Brand Trust",
+    title: "建立品牌信任",
     description:
-      "Lorem ipsum dolor sit amet consectetur adipisicing elit. A odio velit cum aliquam. Natus consectetur dolores.",
+      "通过专业的设计和优质的内容，建立强大的品牌形象，赢得客户的信任和认可。",
   },
   {
     icon: "LineChart",
-    title: "More Leads",
+    title: "获取更多潜在客户",
     description:
-      "Lorem ipsum dolor sit amet consectetur adipisicing elit. A odio velit cum aliquam, natus consectetur.",
+      "优化的用户体验和有效的营销策略，帮助您吸引更多的潜在客户，扩大业务范围。",
   },
   {
     icon: "Wallet",
-    title: "Higher Conversions",
+    title: "提高转化率",
     description:
-      "Lorem ipsum dolor sit amet consectetur adipisicing elit. Natus consectetur. A odio velit cum aliquam",
+      "通过精心设计的用户流程和清晰的行动号召，显著提高访客到客户的转化率。",
   },
   {
     icon: "Sparkle",
-    title: "Test Marketing Ideas",
+    title: "测试营销创意",
     description:
-      "Lorem ipsum dolor sit amet consectetur adipisicing elit. A odio velit cum aliquam. Natus consectetur dolores.",
+      "快速验证和测试不同的营销策略，找到最适合您业务的推广方式。",
   },
 ];
 
@@ -40,15 +40,13 @@ export const BenefitsSection = () => {
     <section id="benefits" className="container py-24 sm:py-32">
       <div className="grid lg:grid-cols-2 place-items-center lg:gap-24">
         <div>
-          <h2 className="text-lg text-primary mb-2 tracking-wider">Benefits</h2>
+          <h2 className="text-lg text-primary mb-2 tracking-wider">优势特点</h2>
 
           <h2 className="text-3xl md:text-4xl font-bold mb-4">
-            Your Shortcut to Success
+            您通往成功的捷径
           </h2>
           <p className="text-xl text-muted-foreground mb-8">
-            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Non
-            ducimus reprehenderit architecto rerum similique facere odit
-            deleniti necessitatibus quo quae.
+            我们提供全面的解决方案，帮助您的业务快速成长。从品牌建设到客户转化，每一步都为您的成功铺平道路。
           </p>
         </div>
 
